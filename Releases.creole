@@ -2,6 +2,5 @@
 
 ==Release 1.0.0==
 
-Django Useraudit is a new project that contains the previous [[https://github.com/muccg/django-userlog|Django Userlog]] project and additional password and inactive user expiration features.
+The first version of Django Useraudit that contains all the functionality in [[https://github.com/muccg/django-userlog|Django Userlog]] plus the password and inactive user expiration features.
 
-We also plan to add more features to the project, like suspicious login warnings based on geolocation, different device etc.
