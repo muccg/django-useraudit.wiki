@@ -1,12 +1,12 @@
-== How Userlog works ==
+# How Userlog works
 
-=== Logging the successful logins ===
+## Logging the successful logins 
 
 This part is very straightforward. We are using the User Login signal provided by Django Auth to detect when someone loged in to the system.
 
 The signal provides the user object and the request so we have all the needed information available.
 
-=== Logging the failed login attempts ===
+## Logging the failed login attempts
 
 This one is trickier, because there is no signal for failed log in attempts. 
 
